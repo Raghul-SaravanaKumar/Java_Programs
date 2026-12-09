@@ -1,10 +1,10 @@
-import java.util.*
+import java.util.Scanner;
 
-public class Solution{
-  public static void main (String[] test){
-    Scanner sc = new Scanner (System.in);
+public class Formating {
+  public static void main(String[] test) {
+    Scanner sc = new Scanner(System.in);
     String S = sc.nextLine().toUpperCase();
-    S = S.replaceAll("\\s+"," ");
+    S = S.replaceAll("\\s+", " ");
     System.out.print(S);
   }
 }
